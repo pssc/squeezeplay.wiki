@@ -18,12 +18,13 @@
 * HDMI-cec control.
 * Improved signal handling
 * Standard watchdog support & marker file ( /tmp/jive )
+* i2c bus support
 
 ## General
 * HTTP Proxy Support (Must support connect on 80 and 443)
 * SSH tunnelled LMS Support (option via proxy supporting connect on 22/(target ssh port))
 * AutoSkin(From SBT) Support for theme switching for touch/remote access (skins are selectable)
-* HDSkin -- enachnnced resolutuin and setup as a remote skin.
+* HDSkin -- enhanced resolution and set-up as a remote skin.
 * HDGridSkin
 * Improved Caching
 * Preaching of playlists/now playing items.
@@ -39,7 +40,7 @@
 * Target framerate set at start.
 * Improved Server discovery using tasks.
 * Improved UDAP support with additional commands for local player control
-* Additonal Key to action mapping.
+* Additional Key to action mapping.
  
 # Development
 ## linux
