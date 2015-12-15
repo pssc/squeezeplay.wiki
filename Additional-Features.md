@@ -36,7 +36,9 @@
 * Enhanced NowPlaying Visualiser options
 * Optimised Window Transitions
 * Target framerate set at start.
-
+* Improved Server discovery using tasks.
+* Improved UDAP support with additional commands for local player control
+ 
 # Development
 ## linux
 * backlight level
