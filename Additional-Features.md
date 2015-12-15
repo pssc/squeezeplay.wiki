@@ -19,6 +19,7 @@
 * Improved signal handling
 * Standard watchdog support & marker file ( /tmp/jive )
 * i2c bus support
+* wicd Support
 
 ## General
 * HTTP Proxy Support (Must support connect on 80 and 443)
