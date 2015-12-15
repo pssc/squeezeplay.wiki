@@ -42,6 +42,9 @@
 * Improved UDAP support with additional commands for local player control
 * Additional Key to action mapping.
 * 800x480Skin Touchscreen.
+* View Port based Scaling Available for Skins/Screen Savers.
+* Clock ScreenSaver partially converted using above.
+* Images can be resized in squeezeplay.
  
 # Development
 ## linux
