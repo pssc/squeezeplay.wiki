@@ -46,6 +46,8 @@
 * View Port based Scaling Available for Skins/Screen Savers.
 * Clock ScreenSaver partially converted using above.
 * Images can be resized in squeezeplay.
+* Improved Start-up 
+* Improved theme loading
  
 # Development
 ## linux
