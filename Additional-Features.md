@@ -48,12 +48,14 @@
 * Images can be resized in squeezeplay.
 * Improved Start-up 
 * Improved theme loading
+* FrameWork for settings/menus based on setting meta information
  
 # Development
 ## linux
 * backlight level
 * VNCL4010 Adafruit based sensor light level
 * SSH tunnel paring with server.
+* Server based setting available for Applets
 
 ## General
 * Power Off Timer
