@@ -17,6 +17,7 @@
 * VNCL4010 Adafruit based sensor for proximity power on (back light level in dev)
 * HDMI-cec control.
 * Improved signal handling
+* Standard watchdog support & marker file ( /tmp/jive )
 
 ## General
 * HTTP Proxy Support (Must support connect on 80 and 443)
