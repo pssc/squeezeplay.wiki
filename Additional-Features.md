@@ -38,6 +38,7 @@
 * Target framerate set at start.
 * Improved Server discovery using tasks.
 * Improved UDAP support with additional commands for local player control
+* Additonal Key to action mapping.
  
 # Development
 ## linux
