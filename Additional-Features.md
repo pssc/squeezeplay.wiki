@@ -41,6 +41,7 @@
 * Improved Server discovery using tasks.
 * Improved UDAP support with additional commands for local player control
 * Additional Key to action mapping.
+* 800x480Skin Touchscreen.
  
 # Development
 ## linux
