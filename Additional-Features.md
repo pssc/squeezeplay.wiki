@@ -64,9 +64,4 @@
 * Touch Screen Detection and Calibration
 
 ## General
-
-
-
-
-
-Power Off Timer
+* Wallpaper Handling and filtering/Scaling
