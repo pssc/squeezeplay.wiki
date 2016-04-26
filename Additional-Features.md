@@ -49,13 +49,24 @@
 * Improved Start-up 
 * Improved theme loading
 * FrameWork for settings/menus based on setting meta information
- 
+* Power Off Timer
+* Remember NowPlaying screen
+* New HDSkin visualiser options
+* Selectable & Scalable Analogue VUMeters (Currently HDSkin and 800x480 Skins)
+* Option to goto NowPlaying on player connect
+
 # Development
 ## linux
 * backlight level
 * VNCL4010 Adafruit based sensor light level
 * SSH tunnel paring with server.
 * Server based setting available for Applets
+* Touch Screen Detection and Calibration
 
 ## General
-* Power Off Timer
+
+
+
+
+
+Power Off Timer
