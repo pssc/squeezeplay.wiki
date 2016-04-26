@@ -3,7 +3,6 @@
 * Audio Out Selection
 * DispmanX Graphic Acceleration
 * DispmanX multi screen support
-* DispmanX assisted frame buffer copy
 * Image cache scaled to device.
 * Offical Pi LCD Support
 
