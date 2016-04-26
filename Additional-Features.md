@@ -53,6 +53,7 @@
 * New HDSkin visualiser options
 * Selectable & Scalable Analogue VUMeters (Currently HDSkin and 800x480 Skins)
 * Option to goto NowPlaying on player connect
+* ImageSourceLocalStorage Scaling or disable limit
 
 # Development
 ## linux
